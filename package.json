@@ -24,9 +24,9 @@
     "vike": "^0.4.271"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261202.1",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/papaparse": "^5.5.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
@@ -35,7 +35,7 @@
     "tailwindcss-animate": "^1.0.7",
     "tsx": "latest",
     "typescript": "latest",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "wrangler": "latest"
   }
 }
